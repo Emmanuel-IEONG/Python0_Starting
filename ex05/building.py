@@ -3,10 +3,13 @@ from sys import argv
 
 def count_characters(text):
     """
-    Displays the sums of each category of characters in text.
+    Count and display the occurrences of character categories in a text.
 
     Args:
-        text (string): string where we count the sums
+        text (str): The text to analyze.
+
+    Returns:
+        None
     """
     print(f"The text contains {len(text)} characters:")
     upper_char = sum(1 for char in text if char.isupper())
@@ -24,15 +27,6 @@ def count_characters(text):
 
 
 def main():
-    """
-    Takes a single string argument and displays the sums of its
-    upper-case characters, lower-case characters,
-    punctuation characters, digits, and spaces.
-
-    Asks for input if none or nothing is provided.
-
-    Raises AssertionError if more than one argument is provided.
-    """
     try:
         if len(argv) < 2:
             try:

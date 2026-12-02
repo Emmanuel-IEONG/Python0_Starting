@@ -2,6 +2,15 @@ from os import get_terminal_size
 
 
 def ft_tqdm(lst: range) -> None:
+    """
+    Yields items from an iterable while displaying a progress bar.
+
+    Args:
+        lst (range): The iterable of values to process.
+
+    Yields:
+        The next item in lst.
+    """
     total = len(lst)
     bar_length = get_terminal_size().columns
     bar_length -= 41

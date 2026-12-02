@@ -2,6 +2,18 @@ import sys
 
 
 def encode_to_morse(s: str) -> str:
+    """
+    Encodes a string containing letters, digits, and spaces in Morse code.
+
+    Args:
+        s (str): The text to encode.
+
+    Returns:
+        str: The text represented in Morse code.
+
+    Raises:
+        AssertionError: If the text contains an unsupported character.
+    """
     NESTED_MORSE = {
         " ": "/ ", "A": ".- ", "B": "-... ", "C": "-.-. ", "D": "-.. ",
         "E": ". ", "F": "..-. ", "G": "--. ", "H": ".... ", "I": ".. ",

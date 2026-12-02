@@ -3,13 +3,6 @@ from ft_filter import ft_filter
 
 
 def main():
-    """
-    Outputs a list of words from S (string) that have lenght greater
-    than N (int).
-
-    Raises AssertionError if the number of arguments is different from 2
-    or if the type of any argument is wrong.
-    """
     try:
         if len(sys.argv) != 3:
             raise AssertionError("the arguments are bad")

@@ -1,8 +1,14 @@
 def ft_filter(function, iterable):
     """
-    Return an iterator yielding those items of iterable for which
-    function(item) is true.
-    If function is None, return the items that are true.
+    Return a list containing the items from iterable for which function is true.
+    If function is None, return the items that are truthy.
+
+    Args:
+        function: A function used to test each item, or None.
+        iterable: An iterable containing the items to filter.
+
+    Returns:
+        list: The items that pass the filter.
     """
     if function is None:
         return [item for item in iterable if item]
