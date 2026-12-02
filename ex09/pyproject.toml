@@ -7,11 +7,13 @@ name = "ft_package"
 version = "0.0.1"
 description = "A sample test package"
 authors = [
-    {name = "eieong", email = "eieong@student.42.fr"}
+	{name = "eieong"},
+	{email = "eieong@student.42.fr"}
 ]
 license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.10"
+urls = {Homepage = "https://github.com/Emmanuel-IEONG/Python0_Starting/tree/main/ex09"}
 
 [tool.setuptools]
 packages = ["ft_package"]
